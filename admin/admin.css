@@ -1,0 +1,172 @@
+.admin-layout {
+    background: #f5f6f8;
+    min-height: 100vh
+}
+
+.admin-navbar {
+    min-height: 58px
+}
+
+.admin-layout .sidebar {
+    min-height: calc(100vh - 58px);
+    padding-bottom: 30px
+}
+
+.admin-layout .sidebar .nav-link {
+    color: #495057;
+    padding: 10px 16px;
+    border-radius: 5px;
+    margin: 2px 9px;
+    font-size: 14px
+}
+
+.admin-layout .sidebar .nav-link i {
+    margin-right: 9px
+}
+
+.admin-layout .sidebar .nav-link.active,
+.admin-layout .sidebar .nav-link:hover {
+    color: #0d6efd;
+    background: #eaf2ff
+}
+
+.admin-layout .sidebar-heading {
+    font-size: 11px;
+    letter-spacing: .08em
+}
+
+.admin-main {
+    min-height: calc(100vh - 115px)
+}
+
+.admin-layout .card {
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px #00000008
+}
+
+.admin-layout .card-header {
+    background: #fff
+}
+
+.admin-layout .table {
+    font-size: 13px;
+    vertical-align: middle
+}
+
+.admin-layout .table img {
+    width: 58px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 4px
+}
+
+.admin-layout .form-label {
+    font-weight: 600;
+    font-size: 13px
+}
+
+.admin-layout .form-control,
+.admin-layout .form-select {
+    font-size: 14px
+}
+
+.admin-stat {
+    font-size: 30px;
+    font-weight: 600
+}
+
+.admin-stat-icon {
+    font-size: 26px;
+    color: #0d6efd
+}
+
+.admin-layout footer {
+    margin-top: 20px
+}
+
+@media(max-width:767px) {
+    .admin-layout .sidebar {
+        min-height: auto
+    }
+
+    .admin-main {
+        min-height: auto
+    }
+}
+
+/* Ancient Egypt admin palette */
+.admin-layout {
+    background: #f5efe3;
+    color: #17313c
+}
+
+.admin-layout .admin-navbar {
+    background: #143746 !important;
+    border-bottom: 3px solid #bd9147
+}
+
+.admin-layout .sidebar {
+    background: #fbf7ee !important;
+    border-color: #e3d6bd !important
+}
+
+.admin-layout .sidebar .nav-link {
+    color: #42565b
+}
+
+.admin-layout .sidebar .nav-link.active,
+.admin-layout .sidebar .nav-link:hover {
+    color: #fff;
+    background: #174b56
+}
+
+.admin-layout .sidebar-heading {
+    color: #ad8031 !important
+}
+
+.admin-layout .admin-main h1 {
+    color: #173d50
+}
+
+.admin-layout .card {
+    border-color: #e5d8c1;
+    box-shadow: 0 5px 18px rgba(23, 43, 53, .06)
+}
+
+.admin-layout .card-header {
+    background: #f8f1e5;
+    border-bottom-color: #e5d8c1;
+    color: #173d50
+}
+
+.admin-layout .btn-primary {
+    background: #174b56;
+    border-color: #174b56
+}
+
+.admin-layout .btn-primary:hover {
+    background: #267e7d;
+    border-color: #267e7d
+}
+
+.admin-layout .btn-outline-primary {
+    color: #174b56;
+    border-color: #174b56
+}
+
+.admin-layout .btn-outline-primary:hover {
+    background: #174b56;
+    color: #fff
+}
+
+.admin-layout .table thead th {
+    color: #9a702b
+}
+
+.admin-layout .admin-stat-icon {
+    color: #bd9147
+}
+
+.admin-layout .badge.text-bg-success {
+    background: #2d8177 !important
+}
